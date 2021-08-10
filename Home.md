@@ -13,7 +13,7 @@ Step 1(To add it in the model server):
   6. To restart python server, Run the following command from the project root - `nohup python realtime_inference_service.py &`
 
 Step 2(To add it the UI):
-  1. Go to inference-client-website folder.
+  1. Go to vm/server where inference-client-website folder is deployed.
   2. In the ip_language_map.json, add the newly added language code to the respective ip of the vm deployed in the previous step.
   3. In the language_details.json, add the newly added language details to the list. (eg: [ {"id":"indian-english", "code":"en-IN", "name": "English (IN)"}] )
   4. To restart the client server, do the following:
